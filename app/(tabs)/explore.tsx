@@ -4,7 +4,7 @@ import { StyleSheet, Text, View } from "react-native";
 export default function TabTwoScreen() {
   return (
     <View style={styles.container}>
-      <Text>Tab Two</Text>
+      <Text>Estas logeado correctamente user XD</Text>
     </View>
   );
 }
